@@ -91,6 +91,14 @@ Assets/
 
 ## 4. Constantes físicas (NÃO alterar)
 
+MASS   = 0.0459 kg     (bola de golfe real)
+RADIUS = 0.02135 m     (42.7 mm de diâmetro)
+AREA   = 0.00143 m²    (π r²)
+RHO    = 1.225 kg/m³   (ar ao nível do mar)
+G      = 9.81 m/s²
+Cd     = 0.25          (drag coefficient com dimples)
+Cl     = min(1.9·S, 0.33), onde S = ω·r/v
+
 
 
 ### Superfícies (PhysicsMaterial + Surface.Type)
