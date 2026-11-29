@@ -57,3 +57,17 @@ DOF, motion blur, múltiplos shaders customizados.
 
 ### 3.2 Estrutura de pastas (obrigatória)
 
+
+### 3.3 Convenções de código
+
+- PascalCase para classes/métodos públicos, `_camelCase` para privados.
+- `[SerializeField]` em vez de `public` para campos de inspector.
+- Sem `FindObjectOfType` em runtime — usar injeção via inspector ou singleton controlado.
+- Comentários em português.
+- Nenhum `Debug.Log` em build final (usar `#if UNITY_EDITOR`).
+
+---
+
+## 4. Constantes físicas (NÃO alterar)
+
+
