@@ -57,6 +57,27 @@ DOF, motion blur, múltiplos shaders customizados.
 
 ### 3.2 Estrutura de pastas (obrigatória)
 
+Assets/
+├── Scripts/
+│   ├── Physics/       GolfPhysics.cs, BallPhysics.cs
+│   ├── Input/         SwingController.cs, SpinInputUI.cs
+│   ├── Course/        HoleData.cs, TourData.cs, Surface.cs
+│   ├── Managers/      LevelManager.cs, GameManager.cs, QualityScaler.cs
+│   ├── UI/            HUD.cs, ClubSelectorUI.cs, ResultScreen.cs
+│   ├── Camera/        CameraFollow.cs
+│   └── Core/          GameEvents.cs
+├── Data/
+│   ├── Clubs/         (6 ScriptableObjects: Driver, Wood3, Iron5, Iron9, Wedge, Putter)
+│   ├── Holes/         (27 ScriptableObjects)
+│   └── Tours/         (3 ScriptableObjects)
+├── Art/
+│   ├── Materials/
+│   ├── Models/
+│   └── Textures/
+├── Prefabs/
+├── Scenes/            MainMenu.unity, Gameplay.unity
+└── GOLF_GAME_SPEC.md  (este arquivo)
+
 
 ### 3.3 Convenções de código
 
