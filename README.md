@@ -227,3 +227,27 @@ Regras de ouro:
 > Não remover entradas antigas.
 
 
+---
+
+## 12. Protocolo do agente
+
+Ao receber uma tarefa:
+
+1. **Ler este arquivo inteiro** (§1 a §12).
+2. Identificar em qual seção da §10.3 a tarefa se encaixa.
+3. Se a tarefa exige mudar algo em §10.1 (`[STABLE]`), **perguntar antes**.
+4. Se a tarefa exige mudar uma constante de §4 ou §5, **perguntar antes**.
+5. Implementar.
+6. **Atualizar §10** (mover item para `[STABLE]` ou marcar `[WIP]`).
+7. **Adicionar entrada no §11** (changelog).
+8. Só então responder ao usuário.
+
+Ao responder, sempre informar:
+- Qual seção de §10 foi alterada.
+- Qual versão do changelog foi criada.
+- Qual é o próximo item pendente de §10.3.
+
+**Em caso de dúvida sobre qualquer decisão de design ou arquitetura,
+perguntar. Não inferir.**
+
+
